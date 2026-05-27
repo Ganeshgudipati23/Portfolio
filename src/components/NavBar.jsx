@@ -9,13 +9,13 @@ const NavBar = () => {
       icon: <FaLinkedin />,
       key: 'linkedin',
       color: '#0077B5',
-      link: 'https://www.linkedin.com/in/saipranith-elaprolu-2407142a5/' // Replace with your LinkedIn URL
+      link: 'https://www.linkedin.com/in/gudipati-sai-ganesh-296278208' // Replace with your LinkedIn URL
     },
     {
       icon: <FaGithub />,
       key: 'github',
       color: '#333',
-      link: 'https://github.com/saipranith57' // Replace with your GitHub URL
+      link: 'https://github.com/Ganeshgudipati23' // Replace with your GitHub URL
     }
   ];
 
